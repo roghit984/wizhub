@@ -1,0 +1,19 @@
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(to bottom, #e3f2fd, #f3e5f5); /* Soft gradient for calm feel */
+    color: #333;
+    animation: fadeIn 1s ease-in; /* Subtle animation */
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.card {
+    transition: transform 0.3s; /* Hover effect */
+}
+.card:hover {
+    transform: scale(1.05);
+}
+#study-music {
+    display: none; /* Hidden by default */
+}
